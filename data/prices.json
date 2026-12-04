@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-04T07:40:37.097622+00:00",
+  "updated": "2026-12-04T16:46:33.529725+00:00",
   "data": {
     "lithium_carbonate": {
       "price": 19.46,
@@ -9,14 +9,14 @@
       "source": "캐시(SMM 계약 후 실시간)"
     },
     "aluminum": {
-      "price": 2862.0,
-      "chg_pct": 1.25,
+      "price": 2879.25,
+      "chg_pct": 1.86,
       "unit": "USD/mt",
       "source": "Yahoo Finance (LME ALI=F)"
     },
     "copper": {
-      "price": 12175.0,
-      "chg_pct": 1.11,
+      "price": 12452.0,
+      "chg_pct": 3.41,
       "unit": "USD/mt",
       "source": "Yahoo Finance (COMEX HG=F)"
     },
@@ -33,7 +33,7 @@
         "chg_pct": -3.6,
         "source": "SMM(수동갱신)"
       },
-      "updated": "2026-12-04T07:40:37.097622+00:00"
+      "updated": "2026-12-04T16:46:33.529725+00:00"
     }
   },
   "history": [
@@ -15346,6 +15346,14 @@
       "li": 19.46,
       "al": 2862.0,
       "cu": 12175.0,
+      "smm_system": 82.6,
+      "smm_cell": 45.1
+    },
+    {
+      "timestamp": "2026-12-04T16:46:33.529725+00:00",
+      "li": 19.46,
+      "al": 2879.25,
+      "cu": 12452.0,
       "smm_system": 82.6,
       "smm_cell": 45.1
     }
